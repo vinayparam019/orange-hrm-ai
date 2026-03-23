@@ -4,3 +4,9 @@ export interface EmployeeDetails {
   lastName: string;
   employeeId: string;
 }
+
+export interface EmployeeLoginDetails {
+  username: string;
+  password: string;
+  status: "Enabled" | "Disabled";
+}

@@ -1,2 +1,5 @@
 node_modules
 package-lock.json
+qtm4j-mcp/
+.vscode/
+CLAUDE.md

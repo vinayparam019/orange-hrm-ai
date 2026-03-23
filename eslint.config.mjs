@@ -14,6 +14,7 @@ const compat = new FlatCompat({
 });
 
 export default [
+  { ignores: ["qtm4j-mcp/**"] },
   ...compat.extends(
     "eslint:recommended",
     "plugin:@typescript-eslint/recommended",
