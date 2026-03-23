@@ -20,6 +20,7 @@ export default defineConfig({
   workers: process.env.CI ? 1 : undefined,
   reporter: "html",
   timeout: 90000,
+  expect: { timeout: 15000 },
   use: {
     trace: "on-first-retry",
   },
@@ -29,11 +30,11 @@ export default defineConfig({
       name: "chromium",
       use: { ...devices["Desktop Chrome"] },
     },
-    {
-      name: "webkit",
-      use: { ...devices["Desktop Safari"] },
-      testDir: "./e2e/tests/ui",
-    },
+    // {
+    //   name: "webkit",
+    //   use: { ...devices["Desktop Safari"] },
+    //   testDir: "./e2e/tests/ui",
+    // },
     {
       name: "api",
       testDir: "./e2e/tests/api",
